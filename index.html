@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+    />
+    <link rel="stylesheet" href="TechnicolorMAN.css" />
+
+    <title>Layout con 3 Boxes</title>
+  </head>
+  <body>
+    <main class="layout">
+      <section class="box box-titulo">Patrón Technicolor</section>
+
+      <section id="box1" class="box box-media">
+        <p class="subtitulo">1. Color buffer</p>
+        <div class="fila-casillas" aria-label="Fila de 10 casillas">
+          <div id="casilla1" class="casilla"></div>
+          <div id="casilla2" class="casilla"></div>
+          <div id="casilla3" class="casilla"></div>
+          <div id="casilla4" class="casilla"></div>
+          <div id="casilla5" class="casilla"></div>
+          <div id="casilla6" class="casilla"></div>
+          <div id="casilla7" class="casilla"></div>
+          <div id="casilla8" class="casilla"></div>
+          <div id="casilla9" class="casilla"></div>
+          <div id="casilla10" class="casilla"></div>
+        </div>
+      </section>
+
+      <section id="box2" class="box box-media">
+        <p class="subtitulo">2. Stats</p>
+        <div class="stats-controles">
+          <button id="btn-comprimir"   class="stats-btn">Comprimir</button>
+          <button id="btn-descomprimir" class="stats-btn">Descomprimir</button>
+          <div class="iteraciones-display">
+            Iteraciones: <span id="contador">0</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="box3" class="box box-inferior">
+        <p class="subtitulo">3. Binary</p>
+        <div id="binary-display" class="binary-display"></div>
+      </section>
+    </main>
+  <script src="Binary-to-ColorConverter.js"></script>
+  <script src="Contador.js"></script>
+  </body>
+</html>
